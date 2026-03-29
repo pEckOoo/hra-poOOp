@@ -1,0 +1,33 @@
+  nacitanie z konzoly
+- zadanie hesla jeho kontrola
+- vyber dvoch hracov
+
+- automaticky hod kockou
+    kto zacne prvy
+
+- na koľko ťahou sa  bude hrať
+
+  objekty
+- bojovnici: sila, život, rýchlosť, zbraň, obrana, mana, meno
+- zbrane: názov, sila, rýchlosť, mana, typ (meč, luk, palica, štít), 2x sila/rýchlosť/mana
+- utoč, obrana, kúzlo, uzdravenie, šanca na kritický zásah, random útok/obrana, maskovanie
+
+  bojovnici - wariors:
+- archer: slabší, rýchlejší, menej života, luk, 10% obrana
+- mage: slabší, pomalší, menej života, palica, kúzla
+- tank: silný, rýchly, stred života, meč, kúzla
+- defender: silný, pomaly, veľa života, meč, štít
+- hunter: slabší, rýchlejší, menej života, ľahký meč, maskovanie
+-
+
+  zbrane
+- meč: silný, pomalý, 95 % života, 100 % útok, 75% obrana, 25% šanca na kritický zásah
+- luk: slabší, rýchlejší, 60 % života, 70% útok, obrana, 50% šanca na kritický zásah
+- palica: slabší, rýchlejší, veľa many, 25% uzdravanie, 100 % života, 50 % útok, 100% random obrana,
+          100% šanca na kritický zásah
+- štít: silný, pomalý, 110% života, 110% obrana, 25% útok, 10 % šanca na kritický zásah
+- ľahký meč: slabší, rýchlejší, 80 % života, 55% - 75% random útok, 50% obrana, 35% šanca na kritický zásah
+
+
+
+
